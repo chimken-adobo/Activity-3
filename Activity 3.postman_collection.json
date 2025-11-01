@@ -1,0 +1,131 @@
+{
+	"info": {
+		"_postman_id": "76b37d4c-1de6-44d4-84cb-e8bebd365998",
+		"name": "Activity 3",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48814926",
+		"_collection_link": "https://blickyy213285-2421396.postman.co/workspace/0624e171-d57d-44ee-81a6-c7b72ccf849f/collection/48814926-76b37d4c-1de6-44d4-84cb-e8bebd365998?action=share&source=collection_link&creator=48814926"
+	},
+	"item": [
+		{
+			"name": "Get all books",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": ""
+				},
+				"url": {
+					"raw": "http://localhost:3000/books",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"books"
+					]
+				},
+				"description": "This will fetch all books that are in the database"
+			},
+			"response": []
+		},
+		{
+			"name": "Create a new book",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"title\": \"The Pragmatic Programmer\",\r\n  \"author\": { \"name\": \"Andy Hunt\" },\r\n  \"category\": { \"name\": \"Programming\" },\r\n  \"year\": 1999,\r\n  \"description\": \"Practical tips for software craftsmanship.\",\r\n  \"link\": \"https://example.com/pragmatic\",\r\n  \"image\": \"/uploads/cover-123.jpg\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/books",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"books"
+					]
+				},
+				"description": "This creates a new book that includes all of the details"
+			},
+			"response": []
+		},
+		{
+			"name": "Get one book",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"description": "This fetches a specific book to view its details"
+			},
+			"response": []
+		},
+		{
+			"name": "Update a book",
+			"request": {
+				"method": "PATCH",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"title\": \"The Pragmatic Programmer (20th Anniversary)\",\r\n  \"year\": 2019,\r\n  \"author\": { \"name\": \"Andrew Hunt\" },\r\n  \"category\": { \"name\": \"Software\" },\r\n  \"link\": \"https://example.com/pragmatic-20\",\r\n  \"image\": \"/uploads/cover-456.jpg\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/books/6",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"books",
+						"6"
+					]
+				},
+				"description": "This updates the information of a selected book like a title or a year to a new value"
+			},
+			"response": []
+		},
+		{
+			"name": "Delete a book",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": ""
+				},
+				"url": {
+					"raw": "http://localhost:3000/books/7",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"books",
+						"7"
+					]
+				},
+				"description": "This deletes a specific book"
+			},
+			"response": []
+		}
+	]
+}

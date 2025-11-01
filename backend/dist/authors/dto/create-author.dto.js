@@ -20,11 +20,5 @@ __decorate([
     (0, class_validator_1.MaxLength)(200),
     __metadata("design:type", String)
 ], CreateAuthorDto.prototype, "name", void 0);
-__decorate([
-    (0, swagger_1.ApiPropertyOptional)({ example: 'Author bio', description: 'Short biography' }),
-    (0, class_validator_1.IsOptional)(),
-    (0, class_validator_1.MaxLength)(2000),
-    __metadata("design:type", String)
-], CreateAuthorDto.prototype, "bio", void 0);
 exports.CreateAuthorDto = CreateAuthorDto;
 //# sourceMappingURL=create-author.dto.js.map

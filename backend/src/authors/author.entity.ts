@@ -9,9 +9,6 @@ export class Author {
   @Column()
   name: string;
 
-  @Column({ nullable: true })
-  bio?: string;
-
   @OneToMany(() => Book, (book) => book.author)
   books: Book[];
 }

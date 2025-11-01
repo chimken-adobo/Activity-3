@@ -16,5 +16,8 @@ export declare class BooksController {
     findAll(searchQuery?: string): Promise<import("./book.entity").Book[]>;
     findOne(id: string): Promise<import("./book.entity").Book>;
     update(id: string, dto: UpdateBookDto): Promise<import("./book.entity").Book>;
-    remove(id: string): Promise<import("typeorm").DeleteResult>;
+    remove(id: string): Promise<{
+        message: string;
+        id: number;
+    }>;
 }

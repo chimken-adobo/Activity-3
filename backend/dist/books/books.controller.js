@@ -113,6 +113,8 @@ __decorate([
 ], BooksController.prototype, "update", null);
 __decorate([
     (0, common_1.Delete)(':id'),
+    (0, swagger_2.ApiResponse)({ status: 200, description: 'Book deleted successfully' }),
+    (0, swagger_2.ApiResponse)({ status: 404, description: 'Book not found' }),
     __param(0, (0, common_1.Param)('id')),
     __metadata("design:type", Function),
     __metadata("design:paramtypes", [String]),

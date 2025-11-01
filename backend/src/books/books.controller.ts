@@ -83,6 +83,8 @@ export class BooksController {
   }
 
   @Delete(':id')
+  @ApiResponse({ status: 200, description: 'Book deleted successfully' })
+  @ApiResponse({ status: 404, description: 'Book not found' })
   remove(@Param('id') id: string) {
     return this.booksService.remove(Number(id));
   }

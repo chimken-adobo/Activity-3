@@ -173,7 +173,16 @@ export class BooksService {
     return this.booksRepo.save(updatedBook);
   }
 
-  remove(id: number) {
-    return this.booksRepo.delete(id);
+  async remove(id: number) {
+    const book = await this.findOne(id);
+    if (!book) {
+      throw new NotFoundException(`Book with id ${id} not found`);
+    }
+
+    await this.booksRepo.delete(id);
+    return { 
+      message: `Book "${book.title}" has been successfully deleted`,
+      id: id
+    };
   }
 }

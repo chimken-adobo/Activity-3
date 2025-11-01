@@ -23,10 +23,6 @@ __decorate([
     __metadata("design:type", String)
 ], Author.prototype, "name", void 0);
 __decorate([
-    (0, typeorm_1.Column)({ nullable: true }),
-    __metadata("design:type", String)
-], Author.prototype, "bio", void 0);
-__decorate([
     (0, typeorm_1.OneToMany)(() => book_entity_1.Book, (book) => book.author),
     __metadata("design:type", Array)
 ], Author.prototype, "books", void 0);

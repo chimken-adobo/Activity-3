@@ -17,5 +17,8 @@ export declare class BooksService {
     findAll(searchQuery?: string): Promise<Book[]>;
     findOne(id: number): Promise<Book>;
     update(id: number, dto: UpdateBookDto): Promise<Book>;
-    remove(id: number): Promise<import("typeorm").DeleteResult>;
+    remove(id: number): Promise<{
+        message: string;
+        id: number;
+    }>;
 }
