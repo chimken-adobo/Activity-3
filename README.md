@@ -65,7 +65,6 @@ npm start
 - Home shows the library immediately with a search pill on top.
 - Click Add Book to create a book. You can:
   - Enter Title (required), Author, Category, Year, Description, and Link.
-  - Optionally choose a Cover Photo (image/*). The file is uploaded to `/books/upload` and the returned URL is saved on the book.
 - Manage Books lets you search for a book, then edit or delete it.
 - Book cards show the cover; click View to see the full description in a modal or open the detail page for more info.
 
@@ -75,7 +74,7 @@ npm start
 
 - `POST /books` – create a book
 - `PATCH /books/:id` – update a book
-- `GET /books` – list (supports `?search=`)
+- `GET /books` – list
 - `GET /books/:id` – get one
 - `DELETE /books/:id` – remove
 
